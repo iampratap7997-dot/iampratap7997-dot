@@ -70,7 +70,7 @@ Currently, I'm strengthening my backend development skills while solving **170+ 
 
 | Platform        | Profile                                                                         |
 | --------------- | ------------------------------------------------------------------------------- |
-| 🟢 **LeetCode** | [150+ Problems Solved](https://leetcode.com/u/Divyansh_Pratap_Singh/)           |
+| 🟢 **LeetCode** | [250+ Problems Solved](https://leetcode.com/u/Divyansh_Pratap_Singh/)           |
 | 🐙 **GitHub**   | [Projects & Open Source](https://github.com/iampratap7997-dot)                  |
 | 💼 **LinkedIn** | [Professional Profile](https://linkedin.com/in/divyansh-pratap-singh-6a7a26391) |
 
@@ -184,8 +184,8 @@ I'm actively practicing **Data Structures & Algorithms using Java**.
 
 ### Progress
 
-* **170+ DSA problems solved**
-* **150+ LeetCode problems**
+* **300+ DSA problems solved**
+* **250+ LeetCode problems**
 * Regular Java problem solving
 * Practicing Arrays, Strings, Hashing, Sliding Window, Linked Lists and Trees
 * Preparing for technical interviews and internship opportunities
