@@ -78,8 +78,8 @@ Currently, I'm strengthening my backend development skills while solving **170+ 
 
 ## 🏆 Achievements & Milestones
 
-* 🧩 Solved **170+ DSA problems**
-* 🟢 Solved **150+ problems on LeetCode**
+* 🧩 Solved **300+ DSA problems**
+* 🟢 Solved **250+ problems on LeetCode**
 * 🌐 Contributed to **Apache open-source projects**
 * 🚀 Built and deployed **Spring Boot backend applications**
 * 🤖 Completed an **AI Micro-Internship**
